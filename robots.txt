@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pharmexpert.github.io/sitemap.xml
-
-Sitemap: https://pharmexpert.github.io/testbank/sitemap.xml
-
 Sitemap: https://pharmexpert.github.io/soff/sitemap.xml
+Sitemap: https://pharmexpert.github.io/testbank/sitemap.xml
+Sitemap: https://pharmexpert.github.io/dars-ishlanma/sitemap.xml
